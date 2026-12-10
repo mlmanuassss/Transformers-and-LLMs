@@ -1,0 +1,15 @@
+torch>=2.2
+transformers[serving]>=5.0
+tokenizers
+datasets>=3.0
+peft>=0.15
+accelerate
+tiktoken>=0.7
+sentence-transformers>=3.0
+gensim>=4.3
+openai>=1.40
+pydantic>=2.6
+numpy>=1.24
+scikit-image>=0.22
+pillow>=10.0
+jupyter
